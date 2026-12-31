@@ -4,8 +4,8 @@
 # of jestacio-oss/preview-releases tagged grapevine.photos-macos-v<version>
 # (FB-436.1); the publish script refuses a template whose url differs.
 cask "grapevine" do
-  version "2026.12.3"
-  sha256 "23fee46c04a5647a9aa78cc73c2ee50d8d07a097541ba400e724932f89fdffd1"
+  version "2026.12.4"
+  sha256 "2e793b259361e84927be221c6025f0082f68bbd0d2eab815b11a7a832a67a267"
 
   url "https://github.com/jestacio-oss/preview-releases/releases/download/grapevine.photos-macos-v#{version}/Grapevine-#{version}.dmg"
   name "Grapevine"
